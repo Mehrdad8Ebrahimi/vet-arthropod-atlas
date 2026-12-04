@@ -1,0 +1,15 @@
+{
+  "id": "genus-species-or-family",
+  "group": "ticks | mites | lice | fleas | flies",
+  "name": "نام فارسی انگل",
+  "scientific": "Scientific name",
+  "summary": "معرفی کوتاه و دقیق",
+  "host": "میزبان یا میزبان‌های مهم",
+  "morph": "ویژگی‌های ریخت‌شناختی قابل مشاهده و افتراقی",
+  "life": "چرخه زندگی و مراحل رشدی",
+  "impact": "اهمیت دامپزشکی و بیماری‌زایی",
+  "diagnosis": "روش نمونه‌گیری و تشخیص",
+  "control": "کنترل و پیشگیری",
+  "source": "منبع علمی، سال، صفحه یا DOI؛ مجوز/اعتبار تصویر",
+  "image": "assets/images/file-name.jpg"
+}
